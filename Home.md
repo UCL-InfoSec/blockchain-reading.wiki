@@ -7,8 +7,8 @@ We spend about 60 minutes per paper. 30-40 minutes are allotted to the main pres
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
 | 20th March 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Decentralization in Bitcoin and Ethereum Networks](https://arxiv.org/pdf/1801.03998) | Haaroon Yousaf |  |
-| 3rd April 2018 | 10:30-11:30 | MPEB 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
-| 16th April 2018 | 10:30-11:30 | MPEB 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
+| 3rd April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
+| 16th April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
 
 ##  Paper pool
 If you would like to suggest or request a paper to present, please refer to our local document (pinned to the UCL InfoSec Slack channel named `#blockchainers`).
@@ -21,4 +21,4 @@ If you would like to suggest or request a paper to present, please refer to our 
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 20th Feburary | 10:30-11:30 | MPEB 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
+| 20th Feburary | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
