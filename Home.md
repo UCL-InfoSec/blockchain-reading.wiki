@@ -1,4 +1,4 @@
-Welcome to the UCL Blockchain Reading Group. We meet regularly to discuss measurement papers.
+Welcome to the UCL Blockchain Reading Group. We meet fortnightly to discuss papers on blockchain design and applications, with a focus on security and privacy.
 
 ## Meeting agenda
 We spend about 60 minutes per paper. 30-40 minutes are allotted to the main presentation, while the remaining time is spent on questions and answers or discussions. Slides are preferred but not mandatory. Usually you will find additional resources for the papers such as slides and videos on the conference website; feel free to reuse those during the meeting. 
@@ -18,4 +18,4 @@ We spend about 60 minutes per paper. 30-40 minutes are allotted to the main pres
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 20th Feburary | 10:30-11:00 | MPEB 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
+| 20th Feburary | 10:30-11:30 | MPEB 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
