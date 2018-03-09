@@ -6,9 +6,9 @@ We spend about 60 minutes per paper. 30-40 minutes are allotted to the main pres
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 20th March 2018 | 11:00-11:30 | MPEB 6.12a | [Decentralization in Bitcoin and Ethereum Networks](https://arxiv.org/pdf/1801.03998) | Haaroon Yousaf |  |
-| 3rd April 2018 | 11:00-11:30 | MPEB 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
-| 16th April 2018 | 11:00-11:30 | MPEB 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
+| 20th March 2018 | 10:30-11:30 | MPEB 6.12a | [Decentralization in Bitcoin and Ethereum Networks](https://arxiv.org/pdf/1801.03998) | Haaroon Yousaf |  |
+| 3rd April 2018 | 10:30-11:30 | MPEB 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
+| 16th April 2018 | 10:30-11:30 | MPEB 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
 
 ## (Optional) How to read research papers
 + [How to read a paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf). S. Keshav. 2007. SIGCOMM Comput. Commun. Rev. 37, 3 (July 2007), 83-84.
