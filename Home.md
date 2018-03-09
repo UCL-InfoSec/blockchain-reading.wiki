@@ -1,7 +1,7 @@
 Welcome to the UCL Blockchain Reading Group. We meet regularly to discuss measurement papers.
 
 ## Meeting agenda
-We spend about 30 minutes per paper. 15 to 20 minutes are allotted to the main presentation, while the remaining time is spent on questions and answers or discussions. Slides are preferred but not mandatory. Usually you will find additional resources for the papers such as slides and videos on the conference website; feel free to reuse those during the meeting. 
+We spend about 60 minutes per paper. 30-40 minutes are allotted to the main presentation, while the remaining time is spent on questions and answers or discussions. Slides are preferred but not mandatory. Usually you will find additional resources for the papers such as slides and videos on the conference website; feel free to reuse those during the meeting. 
 
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
