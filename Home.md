@@ -6,7 +6,6 @@ We spend about 60 minutes per paper. 30-40 minutes are allotted to the main pres
 ## Upcoming meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 17th April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
 | 1st May 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Plasma: Scalable Autonomous Smart Contracts](https://ethresear.ch/t/minimal-viable-plasma/426) | Thomas Sibut-Pinote |  |
 
 ##  Paper pool
@@ -20,5 +19,6 @@ If you would like to suggest or request a paper to present, please refer to our 
 ## Previous meetings
 | Date | Time | Location | Paper | Presenter | Misc |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| 20th Feburary | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
+| 17th April 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [P2P Mixing and Unlinkable Bitcoin Transactions](https://pdfs.semanticscholar.org/02fd/71524e15de535d5e7aa6f79743352cac3992.pdf ) | George Kappos |  |
 | 20th March 2018 | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Decentralization in Bitcoin and Ethereum Networks](https://arxiv.org/pdf/1801.03998) | Haaroon Yousaf |  |
+| 20th Feburary | 10:30-11:30 | [MPEB](https://www.ucl.ac.uk/maps/malet-place-engineering-building) 6.12a | [Sprites and State Channels: Payment Networks that Go Faster than Lightning](hhttps://arxiv.org/abs/1702.05812) | Patrick McCorry |  |
